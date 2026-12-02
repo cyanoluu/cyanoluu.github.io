@@ -83,6 +83,5 @@ footer{background:#272b3e;color:#e5e3e8;font-size:13px;padding:24px 0}
 .group:last-child{margin-bottom:0}
 .grouph{font-size:clamp(26px,3vw,34px);margin-bottom:18px}
 .members{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.member{display:flex;align-items:center;gap:14px;background:white;border:1px solid #e3ddd5;padding:14px 16px;font-weight:600;color:var(--navy)}
-.ini{flex:none;width:44px;height:44px;border-radius:50%;background:var(--cream);color:var(--red);display:grid;place-items:center;font-size:15px;font-weight:800}
+.member{background:white;border:1px solid #e3ddd5;padding:14px 16px;font-weight:600;color:var(--navy)}
 @media(max-width:760px){.subnav{top:0;position:static}.projects{grid-template-columns:1fr}.members{grid-template-columns:1fr}}
