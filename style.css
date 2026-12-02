@@ -1,6 +1,6 @@
 :root{--navy:#33384f;--red:#bf3a32;--cream:#fcefdf;--paper:#fcfaf7;--ink:#252839;--muted:#626575}
 *{box-sizing:border-box}
-html{scroll-padding-top:100px}
+html{scroll-padding-top:150px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 system-ui,sans-serif}
 a{color:inherit}
 a:focus-visible{outline:3px solid var(--red);outline-offset:5px}
@@ -69,3 +69,20 @@ footer{background:#272b3e;color:#e5e3e8;font-size:13px;padding:24px 0}
 .skip{position:absolute;left:8px;top:-100px;background:white;padding:10px;z-index:10}
 .skip:focus{top:8px}
 @media(max-width:760px){.wrap{padding-left:22px;padding-right:22px}.bar{align-items:flex-start;flex-direction:column;justify-content:center;gap:8px;padding-top:14px;padding-bottom:14px}nav{gap:9px 16px}.hero-grid,.team-grid,.cards,.two{grid-template-columns:1fr}.hero-grid{padding-top:48px;padding-bottom:48px;gap:20px}.logo{max-width:300px;margin:auto}.hero-small .hero-grid{padding-top:28px;padding-bottom:28px}.hero-small .logo{max-width:160px;margin:0}.section{padding:48px 0}.card{min-height:0}.number{margin-bottom:20px}.contact dl{grid-template-columns:1fr;gap:2px}.contact dd{margin-bottom:12px}html{scroll-padding-top:145px}.pepfig{padding:12px}}
+.subnav{display:block;position:sticky;top:85px;z-index:4;background:var(--paper);border-bottom:1px solid #ddd8d0;padding:12px 0}
+.subnav .wrap{display:flex;flex-wrap:wrap;gap:8px 24px}
+.subnav a{text-decoration:none;font-size:14px;font-weight:650;color:var(--navy)}
+.subnav a:hover{color:var(--red)}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.project{background:white;border:1px solid #e3ddd5;border-left:4px solid var(--navy);padding:24px 28px}
+.project h3{margin-bottom:6px}
+.project .meta{font-size:14px;font-weight:650;color:var(--red);margin-bottom:10px}
+.project p:last-child{margin-bottom:0;color:var(--muted)}
+.project a{color:var(--red)}
+.group{margin-bottom:40px}
+.group:last-child{margin-bottom:0}
+.grouph{font-size:clamp(26px,3vw,34px);margin-bottom:18px}
+.members{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.member{display:flex;align-items:center;gap:14px;background:white;border:1px solid #e3ddd5;padding:14px 16px;font-weight:600;color:var(--navy)}
+.ini{flex:none;width:44px;height:44px;border-radius:50%;background:var(--cream);color:var(--red);display:grid;place-items:center;font-size:15px;font-weight:800}
+@media(max-width:760px){.subnav{top:0;position:static}.projects{grid-template-columns:1fr}.members{grid-template-columns:1fr}}
