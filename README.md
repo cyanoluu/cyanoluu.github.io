@@ -1,2 +1,5 @@
-# cyanoluu.github.io
-https://cyanoluu.github.io/?utm_source=chatgpt.com
+# Sehnal Lab website
+
+https://cyanoluu.github.io/
+
+Pages: `/` (home), `/research/`, `/team/`, `/publications/`, `/contact/`. Shared styles are in `style.css`.
