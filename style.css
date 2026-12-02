@@ -101,3 +101,9 @@ footer{background:#272b3e;color:#e5e3e8;font-size:13px;padding:24px 0}
 .t-podcast{background:#e8e9f0;color:var(--navy)}
 .news-links a{color:var(--red);font-weight:600}
 @media(max-width:760px){.news-item{grid-template-columns:1fr}.news-meta{flex-direction:row;align-items:center}}
+nav{align-items:center}
+.nav-social{display:inline-flex;align-items:center;gap:12px;padding-left:18px;border-left:1px solid #ded9d1}
+.nav-social a{display:inline-flex;padding:4px;border:0;color:var(--navy)}
+.nav-social a:hover{color:var(--red)}
+.nav-social svg{width:20px;height:20px;display:block}
+@media(max-width:760px){.nav-social{padding-left:12px}}
